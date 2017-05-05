@@ -19,7 +19,7 @@ Manual installation of operating system is difficult task for large number of sy
 ```
 
 ### Architectural overview 
-![Acrh1](https://raw.githubusercontent.com/Yadnyawalkya/Kickstart-Project/master/images/arch.png)
+![Acrh2](https://github.com/Yadnyawalkya/Kickstart-Project/blob/master/images/arch1.png)
 
 
 
